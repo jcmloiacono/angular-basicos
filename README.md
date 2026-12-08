@@ -1,27 +1,31 @@
-# Bases
+# Angular Fundamentals Practice
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 11.2.5.
+[English](#english) | [Italiano](#italiano)
 
-## Development server
+## English
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The app will automatically reload if you change any of the source files.
+An Angular learning project with small examples of components, modules, templates and component communication. The current root template displays a Dragon Ball character example; the counter and hero examples are present in the source but commented out in the root template.
 
-## Code scaffolding
+### Examples
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+- A character list and form using inputs, an output event and in-memory data.
+- A counter with increment and decrement actions.
+- Hero detail and list components, including a remove action.
 
-## Build
+### Project status
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory. Use the `--prod` flag for a production build.
+This is a historical practice project. The dependencies in `package.json` specify Angular 14.1, while the original generated README referred to an earlier Angular CLI version. The declared TypeScript range in both `package.json` and `package-lock.json` is not valid npm semver and needs correction before installing dependencies. The repository also contains generated Angular cache files. Installation, build and tests have not been verified for this documentation update; compatibility with a modern Node.js environment should be checked when revisiting the project.
 
-## Running unit tests
+## Italiano
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+Un progetto di apprendimento Angular con piccoli esempi di componenti, moduli, template e comunicazione tra componenti. Il template principale mostra attualmente un esempio con personaggi di Dragon Ball; gli esempi del contatore e degli eroi sono presenti nel codice, ma commentati nel template principale.
 
-## Running end-to-end tests
+### Esempi
 
-Run `ng e2e` to execute the end-to-end tests via [Protractor](http://www.protractortest.org/).
+- Un elenco e un modulo per i personaggi con input, un evento in uscita e dati in memoria.
+- Un contatore con azioni di incremento e decremento.
+- Componenti per i dettagli e l'elenco degli eroi, con un'azione di rimozione.
 
-## Further help
+### Stato del progetto
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+È un progetto storico di esercitazione. Le dipendenze in `package.json` indicano Angular 14.1, mentre il README originale generato faceva riferimento a una versione precedente di Angular CLI. L'intervallo di TypeScript dichiarato in `package.json` e `package-lock.json` non è una versione semver npm valida e va corretto prima di installare le dipendenze. Il repository contiene anche file di cache generati da Angular. Installazione, build e test non sono stati verificati per questo aggiornamento della documentazione; prima di riprendere il progetto occorre controllare la compatibilità con un ambiente Node.js moderno.
